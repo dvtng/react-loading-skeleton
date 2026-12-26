@@ -288,7 +288,7 @@ You may want to make the gradient used in the highlight element narrower or wide
 <Skeleton customHighlightBackground="linear-gradient(90deg, var(--base-color) 40%, var(--highlight-color) 50%, var(--base-color) 60%)" />
 ```
 
-**If you use this prop, the `baseColor` and `highlightColor` props are ignored,** but you can still reference their corresponding CSS variables as shown in the above example.
+When you use this prop, the custom background replaces the default highlight gradient. The skeleton still uses `baseColor` for its background, and you can reference `--base-color` and `--highlight-color` in your custom gradient as shown above.
 
 ![Custom highlight background example](assets/custom-highlight-background.png)
 
